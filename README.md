@@ -1,5 +1,7 @@
 # SidecarGuard
 
+By [V1Y0h](https://github.com/V1Y0h).
+
 [中文](#中文说明) | [English](#english)
 
 ---
