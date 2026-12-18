@@ -34,6 +34,8 @@ SidecarGuard 使用 macOS 原生只读 `CGEventTap`（`.listenOnly`，不拦截�
 
 要求：**macOS 13.0+**，已安装 Xcode Command Line Tools（`swiftc`）。
 
+也可以直接到 [Releases](https://github.com/V1Y0h/SidecarGuard/releases) 下载预编译版本（Apple Silicon / arm64，ad-hoc 签名，首次打开可能需要在「系统设置 → 隐私与安全性」中允许）。
+
 ```bash
 chmod +x scripts/build_app.sh
 ./scripts/build_app.sh
@@ -67,7 +69,7 @@ Sampling a frozen Clip Studio Paint process reveals that the app has **not** cra
 
 ### Build & Run
 
-Requires **macOS 13.0+** and Xcode Command Line Tools:
+Requires **macOS 13.0+** and Xcode Command Line Tools. A prebuilt Apple Silicon (arm64) build is available on [Releases](https://github.com/V1Y0h/SidecarGuard/releases) (ad-hoc signed; allow it in System Settings → Privacy & Security on first launch).
 
 ```bash
 chmod +x scripts/build_app.sh
